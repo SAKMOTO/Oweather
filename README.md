@@ -5,9 +5,9 @@ A weather app built with **Flutter** and **Dart**.
 ## 📱 App Screenshots
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/image1" alt="Oweather Screenshot 1" width="260" />
-  <img src="https://github.com/user-attachments/assets/image2" alt="Oweather Screenshot 2" width="260" />
-  <img src="https://github.com/user-attachments/assets/image3" alt="Oweather Screenshot 3" width="260" />
+  <img src="./Screenshot_1782631711.png" alt="Oweather Screenshot 1" width="260" />
+  <img src="./Screenshot_1782644909.png" alt="Oweather Screenshot 2" width="260" />
+  <img src="./Screenshot_1783062772.png" alt="Oweather Screenshot 3" width="260" />
 </p>
 
 ## ✨ Features
